@@ -1,0 +1,8 @@
+{
+  "name": "档期在手 (Schedule in Hand)",
+  "description": "A smart wedding and event scheduling calendar for iOS and Mac. Features AI-powered schedule parsing from text and images, custom event tracking, and intuitive context menus.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
